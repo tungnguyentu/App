@@ -36,6 +36,7 @@ function TravelDotLinkWebview({route}: TravelDotLinkWebviewProps) {
                 style={styles.flex1}
                 incognito
                 originWhitelist={['https://*']}
+                nestedScrollEnabled
             />
         </ScreenWrapper>
     );
